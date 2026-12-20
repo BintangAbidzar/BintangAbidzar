@@ -4,23 +4,52 @@
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=BintangAbidzar&label=PROFILE%20VIEWS&color=CDF564&labelColor=121212&style=flat-square" alt="Profile views"></p>
 
-<a href="https://github.com/BintangAbidzar"><img src="profile/dist/cards/stats.svg" width="50%" alt="71 contributions in the last 365 days"></a><a href="https://github.com/BintangAbidzar"><img src="profile/dist/cards/activity.svg" width="50%" alt="3 days in a row · 18 active days"></a><a href="https://github.com/BintangAbidzar?tab=repositories"><img src="profile/dist/cards/languages.svg" width="100%" alt="Primary languages by repository · JavaScript 2, Python 1, Jupyter Notebook 1, PowerShell 1, PHP 1, CSS 1, Other 1"></a>
+<a href="https://github.com/BintangAbidzar"><img src="profile/dist/cards/stats.svg" width="50%" alt="72 contributions in the last 365 days"></a><a href="https://github.com/BintangAbidzar"><img src="profile/dist/cards/activity.svg" width="50%" alt="3 days in a row · 18 active days"></a><a href="https://github.com/BintangAbidzar?tab=repositories"><img src="profile/dist/cards/languages.svg" width="100%" alt="Primary languages by repository · JavaScript 3, Python 1, Jupyter Notebook 1, PowerShell 1, PHP 1, CSS 1, Other 1"></a>
 
-<img src="profile/dist/cards/now.svg" width="100%" alt="Current focus · Web, data and IoT">
+<img src="profile/dist/cards/now.svg" width="100%" alt="About me · I study Informatics at Universitas Muhammadiyah Surakarta. I build web apps from the first screen to deployment, and I work on data pipelines and connected devices. I also led HIMATIF, our Informatics student association, in 2024–2025.">
 
-
+<img src="profile/dist/cards/leadership.svg" width="50%" alt="President · HIMATIF FKI UMS · In 2024–2025, I helped revise our rules of procedure, bylaws and policy guidelines. I also coordinated with alumni for the association’s 19th anniversary."><img src="profile/dist/cards/education.svg" width="50%" alt="Undergraduate in Informatics · Faculty of Communication and Informatics Universitas Muhammadiyah Surakarta At LAB RPL, I helped coordinate schedules for practical sessions and quizzes.">
 
 <img src="profile/dist/cards/h-projects.svg" width="100%" alt="Featured projects">
 
-<a href="https://github.com/Robyyaa/Kelompok-PCM-Jebres"><img src="profile/dist/cards/project-pcm-jebres.svg" width="33.33%" alt="PCM Jebres · Python / Django"></a><a href="https://github.com/BintangAbidzar/earthquake-streamlit-dashboard"><img src="profile/dist/cards/project-earthquakes.svg" width="33.33%" alt="Earthquake dashboard · Python / Streamlit"></a><a href="https://github.com/BintangAbidzar/apkcuaca"><img src="profile/dist/cards/project-weather.svg" width="33.33%" alt="Weather app · JavaScript"></a>
+<img src="profile/dist/cards/project-school.svg" width="33.33%" alt="Full-stack school website · Django / TypeScript"><a href="https://github.com/BintangAbidzar/earthquake-streamlit-dashboard"><img src="profile/dist/cards/project-earthquakes.svg" width="33.33%" alt="Earthquake ETL pipeline and dashboard · PySpark / Streamlit"></a><img src="profile/dist/cards/project-attendance.svg" width="33.33%" alt="Fingerprint attendance system · ESP32 / REST API / MySQL">
 
-<img src="profile/dist/cards/project-smart-lighting.svg" width="33.33%" alt="Smart lighting · C++ / MQTT"><img src="profile/dist/cards/project-airflow-pipeline.svg" width="33.33%" alt="Daily sales pipeline · Python / Airflow"><img src="profile/dist/cards/project-hadoop-hdfs.svg" width="33.33%" alt="Hadoop HDFS · Hadoop / HDFS">
+<img src="profile/dist/cards/project-water.svg" width="33.33%" alt="IoT water level monitoring · IoT / MQTT"><img src="profile/dist/cards/project-reviews.svg" width="33.33%" alt="Google Play Store review scraper · Python / google-play-scraper"><img src="profile/dist/cards/project-jastip.svg" width="33.33%" alt="Jastip automation research · Research concept">
+
+<details>
+<summary>Project details</summary>
+
+**Full-stack school website**
+
+I redesigned the school website with React, TypeScript and Vite. A Django REST API supports sign-in and content management. The public pages cover the school profile, services, news, events and contact information. The green and gold layout uses CSS and Intersection Observer for responsive animations. Docker Compose runs the services together.
+
+**Earthquake ETL pipeline and dashboard**
+
+I used PySpark and Pandas in Google Colab to transform earthquake records, then loaded them into PostgreSQL on Supabase with SQLAlchemy. The interactive dashboard runs on Streamlit Cloud.
+
+**Fingerprint attendance system**
+
+An ESP32 DevKit V1 checks an AS608 fingerprint scan and a course code against the active session to confirm attendance in the classroom. The device uses a 4×4 keypad, a 16×2 I²C LCD, a DS3231 clock and a buzzer. A REST API connects it to MySQL and a web dashboard. I ran black-box tests and measured sensor accuracy and system latency. I also contributed to a separate NFC attendance system.
+
+**IoT water level monitoring**
+
+The prototype combines an ultrasonic sensor and a servo. Devices exchange water level readings over MQTT.
+
+**Google Play Store review scraper**
+
+The script uses google-play-scraper to fetch up to 200 reviews per batch. It follows continuation tokens and waits 0.5 seconds between requests. The default target is 2,500 reviews.
+
+**Jastip automation research**
+
+This research concept explores how a WhatsApp chatbot and a web app could collect and summarize orders for a personal shopping service. The plan uses the Waterfall model and black-box testing. The evaluation would measure the order error rate and the time needed to compile each summary.
+
+</details>
 
 <img src="profile/dist/cards/h-stack.svg" width="100%" alt="Tech stack &amp; tools">
 
-<img src="profile/dist/cards/stack.svg" width="100%" alt="Languages · Python · JavaScript · C++ · SQL / Web · Django · HTML · CSS / Data · Airflow · Hadoop HDFS · PostgreSQL / Cloud · Supabase · AWS S3 · Docker / IoT · ESP8266 · MQTT · Mosquitto / Tools · Git · GitHub · Linux · VS Code">
+<picture><source media="(max-width: 640px)" srcset="profile/dist/cards/stack-mobile.svg"><img src="profile/dist/cards/stack.svg" width="100%" alt="Programming languages · Python, TypeScript, JavaScript, Java, SQL / Frontend development · React, Next.js, Vite, HTML5, CSS3 / Backend development · Django, Django REST Framework, REST API, SQLAlchemy / Data engineering &amp; analysis · PySpark, Pandas, Streamlit, Google Colab, Google Play Scraper / Databases · PostgreSQL, Supabase, MySQL / IoT &amp; embedded systems · ESP32, MQTT, REST API integration, Arduino / DevOps &amp; developer tools · Docker, Docker Compose, Git, GitHub, VS Code, PowerShell, uv"></picture>
 
-<img src="profile/dist/cards/h-connect.svg" width="100%" alt="Connect">
+<img src="profile/dist/cards/h-connect.svg" width="100%" alt="Connect with me">
 
 <a href="https://github.com/BintangAbidzar"><img src="profile/dist/cards/social-github.svg" width="50%" alt="GitHub · @BintangAbidzar"></a><a href="https://www.ums.ac.id/"><img src="profile/dist/cards/social-ums.svg" width="50%" alt="University · Universitas Muhammadiyah Surakarta"></a>
 
