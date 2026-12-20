@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 158" width="900" height="158" font-family="Arial,Helvetica,sans-serif" role="img">
+<title>Current focus · Web, data and IoT</title>
+<defs><clipPath id="panel"><rect x="7" y="7" width="886" height="144" rx="22" fill="#F4F1EA"/></clipPath>
+<linearGradient id="purple" x2="1" y2="1"><stop stop-color="#713EFF"/><stop offset="1" stop-color="#4100F5"/></linearGradient></defs>
+<g clip-path="url(#panel)"><rect x="0" y="0" width="900" height="158" rx="0" fill="#121212"/><g font-family="Consolas,monospace"><text x="36" y="47" font-size="12" font-weight="600" letter-spacing="0.8" fill="#CDF564">CURRENT FOCUS</text></g><text x="34" y="91" font-size="30" font-weight="700" letter-spacing="0" fill="#F4F1EA">From sensors to dashboards</text><text x="36" y="125" font-size="18" font-weight="400" letter-spacing="0" fill="#F4F1EA">I use MQTT to control lights, Airflow to process sales data and Streamlit to explore earthquakes.</text></g></svg>
