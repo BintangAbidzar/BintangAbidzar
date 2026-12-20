@@ -12,6 +12,15 @@ async function get(endpoint) {
   return endpoint.startsWith(api) ? response.json() : response.text()
 }
 const [account, calendar] = await Promise.all([get(api), get('https://github.com/users/'+user+'/contributions')])
+// GitHub renders the banner as an image, so embed the photo inside the SVG.
+const avatarUrl = new URL(account.avatar_url)
+avatarUrl.searchParams.set('s', '512')
+const photo = await fetch(avatarUrl, { signal: AbortSignal.timeout(15000) })
+const mime = photo.headers.get('content-type')?.split(';')[0]
+if (!photo.ok || !['image/jpeg','image/png','image/webp','image/gif'].includes(mime)) {
+  throw Error('Invalid GitHub avatar response: ' + photo.status)
+}
+const avatar = Buffer.from(await photo.arrayBuffer()).toString('base64')
 const repos = []
 for (let page=1; ; page++) {
   const batch = await get(api+'/repos?per_page=100&page='+page)
@@ -69,8 +78,12 @@ card('hero',900,416,ink,'Bintang Abidzar · Informatics Engineering Student',
   t(44,278,26,'Informatics Engineering Student')+
   t(44,312,18,'Full-stack web development, data engineering and IoT.',white,400)+
   label(44,373,'UNIVERSITAS MUHAMMADIYAH SURAKARTA  /  INDONESIA')+
-  star(723,192,164,violet)+star(723,192,99,lime)+star(723,192,38,ink)+star(833,72,39,pink)+
-  star(566,284,28,white),url)
+  star(709,201,176,violet)+
+  `<defs><clipPath id="portrait"><circle cx="709" cy="201" r="132"/></clipPath></defs>
+  <circle cx="709" cy="201" r="137" fill="${lime}"/>
+  <image href="data:${mime};base64,${avatar}" x="577" y="69" width="264" height="264"
+    preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>`+
+  star(833,72,39,pink)+star(566,284,28,white),url)
 readme+='\n\n<p align="center"><img src="https://komarev.com/ghpvc/?username=BintangAbidzar&label=PROFILE%20VIEWS&color=CDF564&labelColor=121212&style=flat-square" alt="Profile views"></p>\n\n'
 const metrics = [['Public repositories',repos.length],['Followers',account.followers],['Stars received',repos.reduce((sum,r)=>sum+r.stargazers_count,0)]]
 card('stats',450,400,'url(#purple)',total+' contributions in the last 365 days',
