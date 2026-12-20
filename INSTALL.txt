@@ -1,0 +1,11 @@
+BINTANG - GITHUB PROFILE README
+
+1. Create a PUBLIC repository named exactly BintangAbidzar.
+2. Upload README.md, the profile/ folder, and the .github/ folder from this package.
+3. The README has already been configured for BintangAbidzar; no username replacement is needed.
+4. Commit the changes.
+5. Open the repository Actions tab and enable GitHub Actions if prompted. Run “Generate contribution snake” once manually; it will then refresh daily.
+
+The README uses local SVG card assets. Keep the profile/ folder in the repository; otherwise the custom cards will not load.
+
+Project cards reflect projects/labs you've discussed. Only PCM Jebres has a repository link included because no public repository URL was provided for the other projects.
