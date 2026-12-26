@@ -4,7 +4,7 @@
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=BintangAbidzar&label=PROFILE%20VIEWS&color=CDF564&labelColor=121212&style=flat-square" alt="Profile views"></p>
 
-<a href="https://github.com/BintangAbidzar"><img src="profile/dist/cards/stats.svg" width="50%" alt="94 contributions in the last 365 days"></a><a href="https://github.com/BintangAbidzar"><img src="profile/dist/cards/activity.svg" width="50%" alt="5 days in a row · 21 active days"></a><a href="https://github.com/BintangAbidzar?tab=repositories"><img src="profile/dist/cards/languages.svg" width="100%" alt="Primary languages by repository · JavaScript 3, Python 1, Jupyter Notebook 1, PHP 1, CSS 1, HTML 1"></a>
+<a href="https://github.com/BintangAbidzar"><img src="profile/dist/cards/stats.svg" width="50%" alt="99 contributions in the last 365 days"></a><a href="https://github.com/BintangAbidzar"><img src="profile/dist/cards/activity.svg" width="50%" alt="6 days in a row · 22 active days"></a><a href="https://github.com/BintangAbidzar?tab=repositories"><img src="profile/dist/cards/languages.svg" width="100%" alt="Primary languages by repository · JavaScript 3, Python 1, Jupyter Notebook 1, PHP 1, CSS 1, HTML 1"></a>
 
 <img src="profile/dist/cards/now.svg" width="100%" alt="About me · I study Informatics at Universitas Muhammadiyah Surakarta. I build web apps from the first screen to deployment, and I work on data pipelines and connected devices. I also led HIMATIF, our Informatics student association, in 2024–2025.">
 
